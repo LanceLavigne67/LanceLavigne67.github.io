@@ -29,14 +29,38 @@ function generateLevel() {
 
 function create(obj) {
   // TODO 4: Create a game object based on its type and kind
+  if (obj.type === "obstacle") {
+    makeObstacle(obj)
+  } else if (obj.type === "enemy") {
+    makeEnemy(obj)
+  } else if (obj.type === "powerup") {
+    makePowerup(obj)
+  } else if (obj.type === "goal") {
+    makeGoal(obj)
+  } else if (obj.type === "platform") {
+    makePlatform(obj)
+  }
 }
 
 function filterObjects(type) {
   // TODO 5: Return only the game objects of the specified type
+  var array1 = []
+  for (var i = 0; i < gameObjects.length; i++){
+    var currentObject = gameObjects[i]
+    if (currentObject.type === type){
+      array1.push(currentObject)
+    }
+  }
+  return array1
 }
 
 function moveGameObjects(objectList) {
   // TODO 6: Move all game objects of a single type based on speeds
+  for (var i = 0; i < objectList.length; i++) {
+    var currentObject = objectList[i];
+    
+    
+  }
 }
 
 function handleProjectileCollisions() {
