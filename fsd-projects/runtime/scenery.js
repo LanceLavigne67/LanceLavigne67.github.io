@@ -6,32 +6,37 @@
 
 // TODO 1: Create more scenery instances
 const scenery = {
+  background: {
+    imageUrl: "images/backgrounds/image.png",
+    loopWidth: 0,
+    instances: [{ x: 0, y: 500, width: 1500, height: 500  }],
+  },
   moon: {
     imageUrl: "images/backgrounds/moon.png",
     loopWidth: 0,
-    instances: [{ x: 100, y: 175, width: 150, height: 150 }],
+    instances: [{ x: 50, y: 450, width: 600, height: 600 }],
   },
   building: {
-    imageUrl: "images/backgrounds/building.png",
+    imageUrl: "images/backgrounds/building.webp",
     loopWidth: 1400,
     instances: [
-      { x: 150, width: 99, height: 345, speedX: -3 },
-      { x: 500, width: 99, height: 345, speedX: -3 },
-      { x: 850, width: 99, height: 300, speedX: -3 },
-      { x: 1100, width: 99, height: 345, speedX: -3 },
-      { x: 1350, width: 99, height: 285, speedX: -3 },
+      { x: 150, y: 530, width: 500, height: 345, speedX: -3 },
+      { x: 500, y: 530, width: 500, height: 345, speedX: -3 },
+      { x: 850, y: 530, width: 500, height: 300, speedX: -3 },
+      { x: 1100, y: 530, width: 500, height: 345, speedX: -3 },
+      { x: 1350, y: 530, width: 500, height: 285, speedX: -3 },
     ],
   },
   lamp: {
     imageUrl: "images/backgrounds/lamp.png",
     loopWidth: 1400,
     instances: [
-      { x: 120, width: 50, height: 150, speedX: -4 },
-      { x: 380, width: 45, height: 135, speedX: -4 },
-      { x: 700, width: 50, height: 150, speedX: -4 },
-      { x: 960, width: 55, height: 165, speedX: -4 },
-      { x: 1210, width: 45, height: 140, speedX: -4 },
-      { x: 1380, width: 50, height: 155, speedX: -4 },
+      { x: 120, width: 200, height: 150, speedX: -4 },
+      { x: 380, width: 200, height: 135, speedX: -4 },
+      { x: 700, width: 200, height: 150, speedX: -4 },
+      { x: 960, width: 200, height: 165, speedX: -4 },
+      { x: 1210, width: 200, height: 140, speedX: -4 },
+      { x: 1380, width: 200, height: 155, speedX: -4 },
     ],
   },
 };

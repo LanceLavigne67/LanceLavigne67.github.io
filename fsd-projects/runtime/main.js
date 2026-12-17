@@ -706,7 +706,7 @@ function drawHUD() {
 =            Game Over Screens           =
 ====================================================*/
 function showGameOver() {
-  ctx.fillStyle = "grey";
+  ctx.fillStyle = "red";
   ctx.fillRect(
     canvas.width / 4,
     canvas.height / 6,
@@ -716,7 +716,7 @@ function showGameOver() {
   ctx.fillStyle = "black";
   ctx.font = "800% serif";
   ctx.fillText(
-    "You are dead",
+    "Wasted",
     canvas.width / 4,
     canvas.height / 6 + canvas.height / 5,
     (canvas.width / 16) * 14
@@ -735,7 +735,7 @@ function showGameOver() {
 }
 
 function showWinScreen() {
-  ctx.fillStyle = "grey";
+  ctx.fillStyle = "green";
   ctx.fillRect(
     canvas.width / 4,
     canvas.height / 6,

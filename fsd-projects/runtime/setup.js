@@ -2,12 +2,12 @@
 // You can change these colors:
 const THEME = {
   upperBackground: "midnightblue",
-  ground: "slategrey",
-  lowerBackground: "darkgreen",
+  ground: "purple",
+  lowerBackground: "brown",
 };
 
 // These control the ground position and height:
-const groundY = 350; // Y position of the ground
+const groundY = 500; // Y position of the ground
 const groundHeight = 50; // Height of the ground
 
 // Change these to change the HUD, including health bar colors and sizes
@@ -48,7 +48,7 @@ let health = 100;
 
 // Base game variables
 const frameRate = 60;
-const playerScale = 0.8; //makes the player just a bit smaller. Doesn't affect the hitbox, just the image
+const playerScale = 0.5; //makes the player just a bit smaller. Doesn't affect the hitbox, just the image
 
 // Player variables
 let firstTimeSetup = true;
