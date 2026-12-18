@@ -329,11 +329,12 @@ function drawInteractables() {
   for (let i = 0; i < gameObjects.length; i++) {
     const entity = gameObjects[i];
     const image = document.getElementById(entity.kind);
+    const bottomPadding = entity.kind === "bug" ? entity.height / 8 : 0;
 
     ctx.drawImage(
       image,
       entity.x,
-      entity.y - entity.height,
+      entity.y - entity.height + bottomPadding,
       entity.width,
       entity.height
     );

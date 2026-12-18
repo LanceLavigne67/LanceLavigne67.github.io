@@ -13,12 +13,12 @@ const groundHeight = 50; // Height of the ground
 // Change these to change the HUD, including health bar colors and sizes
 const HUD_SETTINGS = {
   textColor: "white",
-  textFont: "20px Arial",
+  textFont: '20px "Brush Script MT", "Lucida Handwriting", cursive',
   levelPosition: { x: 20, y: 30 },
-  scorePosition: { x: 200, y: 30 },
-  healthBarPosition: { x: 400, y: 15 },
-  healthBarSize: { width: 300, height: 25 },
-  healthBarBorderColor: "black",
+  scorePosition: { x: 20, y: 55 },
+  healthBarPosition: { x: 400, y: 20 },
+  healthBarSize: { width: 600, height: 25 },
+  healthBarBorderColor: "green",
   healthBarFillColor: "green",
   healthBarBackgroundColor: "darkred",
 };
