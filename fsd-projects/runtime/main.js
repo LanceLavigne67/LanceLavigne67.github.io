@@ -72,6 +72,13 @@ $(function () {
     handleHallebotGoalCollision(); // Check for player reaching the goal
     cleanupGameObjects(); // Remove any objects or projectiles marked for deletion
     keyboardControlActions(); // checks key presses and makes the player jump or shoot
+
+    // Keep health in range and start the death animation as soon as it reaches zero.
+    health = Math.max(0, Math.min(100, health));
+    if (health <= 0 && currentAnimationType !== animationTypes.frontDeath) {
+      currentAnimationType = animationTypes.frontDeath;
+      frameIndex = 0;
+    }
   }
 
   function gameLoop() {

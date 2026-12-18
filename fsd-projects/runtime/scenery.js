@@ -14,7 +14,7 @@ const scenery = {
   moon: {
     imageUrl: "images/backgrounds/moon.png",
     loopWidth: 0,
-    instances: [{ x: 50, y: 450, width: 600, height: 600 }],
+    instances: [{ x: -250, y: 380, width: 750, height: 400 }],
   },
   building: {
     imageUrl: "images/backgrounds/building.webp",

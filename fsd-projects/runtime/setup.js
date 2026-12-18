@@ -3,7 +3,7 @@
 const THEME = {
   upperBackground: "midnightblue",
   ground: "purple",
-  lowerBackground: "brown",
+  lowerBackground: "black",
 };
 
 // These control the ground position and height:
@@ -48,7 +48,7 @@ let health = 100;
 
 // Base game variables
 const frameRate = 60;
-const playerScale = 0.5; //makes the player just a bit smaller. Doesn't affect the hitbox, just the image
+const playerScale = 0.8; //makes the player just a bit smaller. Doesn't affect the hitbox, just the image
 
 // Player variables
 let firstTimeSetup = true;

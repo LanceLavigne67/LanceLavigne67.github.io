@@ -141,8 +141,8 @@ const DEFAULT_VALUES = {
   enemy: {
     bug: {
       imageUrl: "images/interactable/bug.png",
-      width: 90,
-      height: 80,
+      width: 150,
+      height: 130,
       hitWidth: 85,
       hitHeight: 75,
       speedX: 0,
@@ -153,7 +153,7 @@ const DEFAULT_VALUES = {
       contactScoreChange: 0,
       projectileHealthChange: 0,
       projectileScoreChange: 50,
-      hp: 2,
+      hp: 1,
       collect: false,
     },
   },
